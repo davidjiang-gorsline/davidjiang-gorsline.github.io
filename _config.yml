@@ -10,10 +10,9 @@ navbar-links:
   Projects: "projects"
   Publications: "publications"
   Notes: "notes"
-  CV: "cv"
   Contact: "contact"
 
-# A circular avatar keeps the navbar height stable across breakpoints.
+# Shown beside the site title in the navbar, and as the preview image when a page is shared.
 avatar: "/assets/media/images/avatar.jpg"
 round-avatar: true
 
@@ -40,15 +39,15 @@ feed_show_tags: true
 # Ensure the default palette matches the personal brand styling.
 page-col: "#FFFFFF"
 text-col: "#404040"
-link-col: "#008AFF"
-hover-col: "#0085A1"
+link-col: "#0069C2"
+hover-col: "#00667A"
 navbar-col: "#EAEAEA"
 navbar-text-col: "#404040"
 navbar-border-col: "#DDDDDD"
 footer-col: "#EAEAEA"
-footer-text-col: "#777777"
+footer-text-col: "#595959"
 footer-link-col: "#404040"
-footer-hover-col: "#0085A1"
+footer-hover-col: "#00667A"
 
 # Remove theme promotion in the footer to keep the focus on personal content.
 remove-ads: true

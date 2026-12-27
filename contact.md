@@ -3,7 +3,7 @@ layout: page
 title: Contact
 ---
 
-- **Email:** [david.jiang-gorsline@gmail.com](mailto:david.jiang-gorsline@gmail.com)
+- **Email:** [david.jianggorsline@gmail.com](mailto:david.jianggorsline@gmail.com)
 - **LinkedIn:** [linkedin.com/in/davidjianggorsline](https://www.linkedin.com/in/davidjianggorsline/)
 - **GitHub:** [github.com/davidjiang-gorsline](https://github.com/davidjiang-gorsline)
 
