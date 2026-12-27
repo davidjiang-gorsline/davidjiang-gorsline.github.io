@@ -33,6 +33,7 @@ I joined RBC in 2023, first in Toronto and now in London. The question has staye
 ## Software
 
 - [contextualized-forecasting-evals](https://github.com/davidjiang-gorsline/contextualized-forecasting-evals). An open-source toolkit for evaluating forecasting models that use text and time series. 2026.
+- TaxOS. An AI agent for Canadian and UK tax questions and financial planning that runs on the user's own device. In development, 2026.
 
 {% if site.posts.size > 0 %}
 ## Notes
