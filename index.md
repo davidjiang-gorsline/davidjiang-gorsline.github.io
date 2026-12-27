@@ -10,29 +10,28 @@ redirect_from:
 
 <img class="photo" src="{{ '/assets/media/images/avatar.jpg' | relative_url }}" alt="David Jiang-Gorsline" width="120" height="120">
 
-# Hi, I'm David Jiang-Gorsline
+# David Jiang-Gorsline
 
-I've always loved math. What I love even more is finding out what it can do for people.
+I lead AI for client analytics at RBC Capital Markets in London. My work sits between engineering and the business: finding problems worth solving with AI, and building products that people use.
 
-These days, that means AI. I lead AI for client analytics at RBC Capital Markets in London. AI is amazing technology, and my goal has always been to figure out how it can actually help us.
+## Background
 
-## How I got here
+I studied mathematics at the University of Waterloo, where I was mostly drawn to theory. A student role at TD Bank showed me the applied side: one of the ideas I prototyped there became the TD MySpend app. By the end of my degree, I wanted to know where else mathematics could be useful, and that led me to the M.S. in Analytics at USC.
 
-I'm from Nova Scotia, and I studied math at Waterloo. Back then, I would have been happy trying to solve the Riemann hypothesis.
+At USC, I sat in on a doctoral computer science course and was offered a research position at the Information Sciences Institute. I worked there on natural language processing and machine common sense, studying how training data affects language models.
 
-But I kept getting pulled towards things people could use. In 2014, as a student at TD Bank, I built a few app prototypes and pitched them to executives. One of those ideas became TD MySpend.
+I then spent two years at EY in Canada, helping companies adopt AI. The work involved going through models and architecture with engineers, then explaining the same choices to the executives who had to make a decision.
 
-Then I went to USC for a master's in analytics. I asked to sit in on a PhD class, managed to keep up, and ended up with a research job. I spent it working on how language models learn common sense. California felt like a dream, and the ambition there was huge.
+I joined RBC in 2023, first in Toronto and now in London. The question has stayed much the same throughout: how to take AI from a technical idea to something people use in their work.
 
-After USC, I joined EY in Canada to help companies put AI to work. I'd get into the technical details with engineers, then explain the same ideas to executives. I learned that building the model is only half the job. The other half is getting people to use it.
+USC has published [a longer profile](https://viterbigradadmission.usc.edu/programs/masters/student-life/student-profiles/#david-jiang-gorsline).
 
-I joined RBC in 2023, first in Toronto and now in London. The technology keeps changing, but my question hasn't: how do we turn it into something people want to use?
+## Other work
 
-## Outside the day job
+- [contextualized-forecasting-evals](https://github.com/davidjiang-gorsline/contextualized-forecasting-evals): an open-source toolkit for evaluating forecasting models that use text and time series.
+- [Analysis of feature influence on Covid-19 Death Rate Per Country Using a Novel Orthogonalization Technique](https://doi.org/10.1101/2021.07.02.21259929): a 2021 preprint with Gaston Gonnet and others.
 
-I built [contextualized-forecasting-evals](https://github.com/davidjiang-gorsline/contextualized-forecasting-evals), an open-source toolkit for testing whether forecasting models are as good as they look. I also co-wrote [a paper on Covid-19 death rates](https://doi.org/10.1101/2021.07.02.21259929) and what might explain the differences between countries.
-
-Away from the computer, I like rock climbing, playing jazz saxophone and back-country canoeing. I also have a longboard, the first thing I bought with my first paycheque after USC.
+Outside work, I enjoy rock climbing, jazz saxophone and back-country canoeing.
 
 {% if site.posts.size > 0 %}
 ## Notes
@@ -42,8 +41,6 @@ Away from the computer, I like rock climbing, playing jazz saxophone and back-co
 {%- endfor %}
 {% endif %}
 
-## Say hello
-
-If you're working out how AI can help the people around you, I'd love to hear about it.
+## Contact
 
 [Email](mailto:david.jianggorsline@gmail.com) · [LinkedIn](https://www.linkedin.com/in/davidjianggorsline/) · [GitHub](https://github.com/davidjiang-gorsline)
