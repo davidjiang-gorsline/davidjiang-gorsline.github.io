@@ -10,9 +10,22 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  {% unless page.url == "/" %}
-  <nav aria-label="Main"><a href="{{ '/' | relative_url }}">David Jiang-Gorsline</a></nav>
-  {% endunless %}
+  <header>
+    <img src="{{ '/assets/media/images/avatar.jpg' | relative_url }}" alt="David Jiang-Gorsline" width="600" height="638">
+    <div>
+      {% if page.url == "/" %}
+      <h1>{{ site.title }}</h1>
+      {% else %}
+      <p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+      {% endif %}
+      <p>RBC Capital Markets<br>London, United Kingdom</p>
+      <ul>
+        <li><a href="mailto:david.jianggorsline@gmail.com">Email</a></li>
+        <li><a href="https://github.com/davidjiang-gorsline">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/davidjianggorsline/">LinkedIn</a></li>
+      </ul>
+    </div>
+  </header>
   <main>
     {% if page.is_note %}
     <h1>{{ page.title }}</h1>

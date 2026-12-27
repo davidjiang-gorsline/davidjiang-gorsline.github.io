@@ -8,7 +8,7 @@ Source for my personal website: <https://davidjiang-gorsline.github.io>
 | --- | --- |
 | All the text on the site | `index.md` |
 | Site title and description | `_config.yml` |
-| Page structure | `_layouts/default.html` |
+| Name, affiliation, contact links and page structure | `_layouts/default.html` |
 | Styling | `assets/css/style.css` |
 | Photo | `assets/media/images/avatar.jpg` |
 
