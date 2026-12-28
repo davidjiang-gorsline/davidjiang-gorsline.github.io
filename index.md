@@ -15,7 +15,7 @@ I've spent my career so far working towards being a full-stack AI expert: someon
 
 I started on the research side at USC, studying how training data affects language models. At EY, I picked up much of the rest. I designed machine learning platforms, led small technical teams, explained the trade-offs to executives and pitched for new projects. Now I lead AI for client analytics at RBC, which takes a bit of everything.
 
-[LinkedIn](https://www.linkedin.com/in/davidjianggorsline/) | [GitHub](https://github.com/davidjiang-gorsline).
+[LinkedIn](https://www.linkedin.com/in/davidjianggorsline/) \| [GitHub](https://github.com/davidjiang-gorsline)
 
 ## Interests
 
@@ -66,15 +66,15 @@ An open-source toolkit for evaluating forecasting models that use text and time 
   <dt>2023–now</dt><dd><strong>RBC Capital Markets</strong>, Toronto, then London</dd>
   <dt>2021–2023</dt><dd><strong>EY</strong>, Toronto, then Montreal</dd>
   <dt>2020</dt><dd><strong>USC Information Sciences Institute</strong>, Los Angeles</dd>
-  <dt>2020</dt><dd><strong>M.S. in Analytics</strong>, University of Southern California</dd>
-  <dt>2019</dt><dd><strong>Bachelor of Mathematics, Mathematical Finance & Combinatorics & Optimization, Speech Communication Minor</strong>, University of Waterloo. Valedictorian, Faculty of Mathematics. Internship includes:</dd>
+  <dt>2020</dt><dd><strong>M.S. in Analytics, LLM research</strong>, University of Southern California</dd>
+  <dt>2019</dt><dd><strong>Bachelor of Mathematics</strong>, University of Waterloo. Double major in Mathematical Finance and in Combinatorics and Optimization, with a minor in Speech Communication. Valedictorian, Faculty of Mathematics. Co-op internships included:
     <ul>
       <li>University research, Waterloo</li>
       <li>Venture capital, Toronto</li>
       <li>Health technology, Amsterdam</li>
-      <li>Investment Banking, Toronto</li>
+      <li>Investment banking, Toronto</li>
       <li>Pension fund management, Toronto</li>
-      <li>Personal Banking Startup, Toronto</li>
+      <li>Personal banking startup, Toronto</li>
     </ul>
   </dd>
 </dl>
