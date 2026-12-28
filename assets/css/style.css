@@ -64,6 +64,7 @@ pre { overflow-x: auto; }
 .timeline dt { padding-left: 1.25rem; font: 600 0.9375rem/1.6 "Open Sans", sans-serif; color: #555; }
 .timeline dd { margin: 0 0 1rem; padding-left: 1.25rem; }
 .timeline dd:last-child { margin-bottom: 0; }
+.timeline ul { margin: 0.25rem 0 0; }
 
 @media (min-width: 40rem) {
   .columns { grid-template-columns: 1fr 1fr; }

@@ -43,12 +43,7 @@ I joined RBC in 2023, first in Toronto and now in London. The question has staye
 </div>
 </div>
 
-## Publications
-
-**Analysis of feature influence on Covid-19 Death Rate Per Country Using a Novel Orthogonalization Technique**<br>
-Gaston Gonnet, John Stewart, Joseph Lafleur, Stephen Keith, Mark McLellan, **David Jiang-Gorsline**, Tim Snider<br>
-*medRxiv* preprint, 2021<br>
-[[paper](https://doi.org/10.1101/2021.07.02.21259929)]
+Outside work, I enjoy rock climbing, jazz saxophone and back-country canoeing.
 
 ## Projects
 
@@ -76,6 +71,20 @@ An open-source toolkit for evaluating forecasting models that use text and time 
   <dt>2020</dt><dd><strong>USC Information Sciences Institute</strong>, Los Angeles</dd>
   <dt>2020</dt><dd><strong>M.S. in Analytics</strong>, University of Southern California</dd>
   <dt>2019</dt><dd><strong>Bachelor of Mathematics</strong>, University of Waterloo. Valedictorian, Faculty of Mathematics</dd>
+  <dt>2014–2019</dt><dd><strong>Undergraduate internships, co-ops and research</strong>
+    <ul>
+      <li>University research, Waterloo</li>
+      <li>Venture capital, Toronto</li>
+      <li>Health technology, Amsterdam</li>
+      <li>Banking, Toronto</li>
+      <li>Pension fund management, Toronto</li>
+    </ul>
+  </dd>
 </dl>
 
-Outside work, I enjoy rock climbing, jazz saxophone and back-country canoeing.
+## Publications
+
+**Analysis of feature influence on Covid-19 Death Rate Per Country Using a Novel Orthogonalization Technique**<br>
+Gaston Gonnet, John Stewart, Joseph Lafleur, Stephen Keith, Mark McLellan, **David Jiang-Gorsline**, Tim Snider<br>
+*medRxiv* preprint, 2021<br>
+[[paper](https://doi.org/10.1101/2021.07.02.21259929)]
