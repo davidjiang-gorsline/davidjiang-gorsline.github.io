@@ -1,5 +1,6 @@
 ---
 layout: default
+title: David Jiang-Gorsline
 redirect_from:
   - /research/
   - /projects/
