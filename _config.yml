@@ -4,6 +4,9 @@ description: "David Jiang-Gorsline leads AI for client analytics at RBC Capital 
 url: "https://davidjiang-gorsline.github.io"
 image: /assets/media/images/avatar.jpg
 
+# Stops GitHub Pages from applying its default theme.
+theme: null
+
 timezone: "America/Toronto"
 permalink: /:year-:month-:day-:title/
 
