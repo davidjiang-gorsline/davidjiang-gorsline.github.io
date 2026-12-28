@@ -10,22 +10,27 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  <header>
-    <img src="{{ '/assets/media/images/avatar.jpg' | relative_url }}" alt="David Jiang-Gorsline" width="600" height="638">
+  <nav aria-label="Main">
+    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <div>
-      {% if page.url == "/" %}
-      <h1>{{ site.title }}</h1>
-      {% else %}
-      <p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
-      {% endif %}
-      <p>RBC Capital Markets<br>London, United Kingdom</p>
-      <ul>
-        <li><a href="mailto:david.jianggorsline@gmail.com">Email</a></li>
-        <li><a href="https://github.com/davidjiang-gorsline">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/davidjianggorsline/">LinkedIn</a></li>
-      </ul>
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/#publications' | relative_url }}">Publications</a>
+      <a href="{{ '/#projects' | relative_url }}">Projects</a>
+      <a href="{{ '/#timeline' | relative_url }}">Timeline</a>
     </div>
+  </nav>
+  {% if page.url == "/" %}
+  <header>
+    <img src="{{ '/assets/media/images/avatar.jpg' | relative_url }}" alt="" width="150" height="150">
+    <h1>{{ site.title }}</h1>
+    <p>I lead AI for client analytics at RBC Capital Markets in London.</p>
+    <p class="links">
+      <a href="mailto:david.jianggorsline@gmail.com">Email</a>
+      <a href="https://github.com/davidjiang-gorsline">GitHub</a>
+      <a href="https://www.linkedin.com/in/davidjianggorsline/">LinkedIn</a>
+    </p>
   </header>
+  {% endif %}
   <main>
     {% if page.is_note %}
     <h1>{{ page.title }}</h1>
