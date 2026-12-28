@@ -51,7 +51,7 @@ header .links a { margin: 0 0.625rem; color: #f2b84b; }
 main { max-width: 44rem; margin: 0 auto; padding: 1rem 1.5rem 4rem; }
 main h1, main h2, main h3 { font-family: "Open Sans", sans-serif; font-weight: 800; line-height: 1.25; }
 main h2 { margin: 3rem 0 1rem; font-size: 1.625rem; }
-main h3 { margin: 0 0 0.5rem; font-size: 1.0625rem; }
+main h3 { margin: 1.5rem 0 0.375rem; font-size: 1.0625rem; }
 main p { margin: 0 0 1.25rem; }
 main ul { margin: 0 0 1.25rem; padding-left: 1.25rem; }
 main li { margin: 0.375rem 0; }
@@ -59,6 +59,7 @@ main img, pre { max-width: 100%; }
 pre { overflow-x: auto; }
 
 .columns { display: grid; gap: 1.5rem 2.5rem; }
+.columns h3 { margin-top: 0; }
 
 .timeline { margin: 0 0 2rem; border-left: 3px solid #f2b84b; }
 .timeline dt { padding-left: 1.25rem; font: 600 0.9375rem/1.6 "Open Sans", sans-serif; color: #555; }

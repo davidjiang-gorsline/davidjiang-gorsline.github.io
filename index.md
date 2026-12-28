@@ -10,15 +10,27 @@ redirect_from:
 
 ## About
 
-I am interested in how AI moves from research into everyday use, and in how to evaluate it properly along the way.
+My goal has been to become a full-stack AI expert: someone who can lead research, build the product, align stakeholders, lead the team and sell the project. Each role has added to that.
 
-I studied mathematics at the University of Waterloo, where I was mostly drawn to theory. A student role at TD Bank showed me the applied side: one of the ideas I prototyped there became the TD MySpend app. By the end of my degree, I wanted to know where else mathematics could be useful, and that led me to the M.S. in Analytics at USC.
+### Research
 
-At USC, I sat in on a doctoral computer science course and was offered a research position at the Information Sciences Institute. I worked there on natural language processing and machine common sense, studying how training data affects language models.
+At USC's Information Sciences Institute, I studied how training data affects language models. I cut the data needed for fine-tuning by 80% while keeping state-of-the-art performance. My research interest now is forecasting that combines text with time series, and how to evaluate it.
 
-I then spent two years at EY in Canada, helping companies adopt AI. The work involved going through models and architecture with engineers, then explaining the same choices to the executives who had to make a decision.
+### Building
 
-I joined RBC in 2023, first in Toronto and now in London. The question has stayed much the same throughout: how to take AI from a technical idea to something people use in their work.
+As a student at TD Bank, I prototyped an idea that became the TD MySpend app. At EY, I designed a machine learning platform that the client's data scientists went on to build their own models on. I am currently building TaxOS, an AI agent for tax and financial planning.
+
+### Aligning stakeholders
+
+At EY, I went through models and architecture with engineers, then explained the same choices to the executives who had to make a decision. At RBC, I work with engineers and business teams to agree which problems AI should solve.
+
+### Leading teams
+
+At EY, I was the technical lead for small teams of data engineers and data scientists. I joined RBC in 2023 and now lead AI for client analytics in London.
+
+### Selling
+
+At EY, I was the solution architect on more than five proposals. I designed the solutions, wrote the statements of work and presented to client executives. That work won contracts in finance, healthcare and retail.
 
 ## Interests
 
