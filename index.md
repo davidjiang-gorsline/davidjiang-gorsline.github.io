@@ -11,11 +11,11 @@ redirect_from:
 
 ## About
 
-I've spent my career so far working towards being a full-stack AI expert: someone who can lead the research, build the project, get stakeholders aligned, lead the team and sell the work.
+I've spent my career so far working towards being a full-stack AI expert: someone who can lead the research, build the project, align stakeholders, motivate the team, and sell the work.
 
 I started on the research side at USC, studying how training data affects language models. At EY, I picked up much of the rest. I designed machine learning platforms, led small technical teams, explained the trade-offs to executives and pitched for new projects. Now I lead AI for client analytics at RBC, which takes a bit of everything.
 
-This is just an overview. My [LinkedIn](https://www.linkedin.com/in/davidjianggorsline/) has the full professional picture, and my projects are on [GitHub](https://github.com/davidjiang-gorsline).
+[LinkedIn](https://www.linkedin.com/in/davidjianggorsline/) | [GitHub](https://github.com/davidjiang-gorsline).
 
 ## Interests
 
@@ -40,7 +40,7 @@ This is just an overview. My [LinkedIn](https://www.linkedin.com/in/davidjianggo
 </div>
 </div>
 
-Outside work, I enjoy rock climbing, jazz saxophone and back-country canoeing.
+Outside work, I enjoy rock climbing, jazz saxophone and back-country portaging.
 
 ## Projects
 
@@ -67,14 +67,14 @@ An open-source toolkit for evaluating forecasting models that use text and time 
   <dt>2021–2023</dt><dd><strong>EY</strong>, Toronto, then Montreal</dd>
   <dt>2020</dt><dd><strong>USC Information Sciences Institute</strong>, Los Angeles</dd>
   <dt>2020</dt><dd><strong>M.S. in Analytics</strong>, University of Southern California</dd>
-  <dt>2019</dt><dd><strong>Bachelor of Mathematics</strong>, University of Waterloo. Valedictorian, Faculty of Mathematics</dd>
-  <dt>2014–2019</dt><dd><strong>Undergraduate internships, co-ops and research</strong>
+  <dt>2019</dt><dd><strong>Bachelor of Mathematics, Mathematical Finance & Combinatorics & Optimization, Speech Communication Minor</strong>, University of Waterloo. Valedictorian, Faculty of Mathematics. Internship includes:</dd>
     <ul>
       <li>University research, Waterloo</li>
       <li>Venture capital, Toronto</li>
       <li>Health technology, Amsterdam</li>
-      <li>Banking, Toronto</li>
+      <li>Investment Banking, Toronto</li>
       <li>Pension fund management, Toronto</li>
+      <li>Personal Banking Startup, Toronto</li>
     </ul>
   </dd>
 </dl>
