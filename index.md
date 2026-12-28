@@ -10,27 +10,11 @@ redirect_from:
 
 ## About
 
-My goal has been to become a full-stack AI expert: someone who can lead research, build the product, align stakeholders, lead the team and sell the project. Each role has added to that.
+I've spent my career so far working towards being a full-stack AI expert: someone who can lead the research, build the project, get stakeholders aligned, lead the team and sell the work.
 
-### Research
+I started on the research side at USC, studying how training data affects language models. At EY, I picked up much of the rest. I designed machine learning platforms, led small technical teams, explained the trade-offs to executives and pitched for new projects. Now I lead AI for client analytics at RBC, which takes a bit of everything.
 
-At USC's Information Sciences Institute, I studied how training data affects language models. I cut the data needed for fine-tuning by 80% while keeping state-of-the-art performance. My research interest now is forecasting that combines text with time series, and how to evaluate it.
-
-### Building
-
-As a student at TD Bank, I prototyped an idea that became the TD MySpend app. At EY, I designed a machine learning platform that the client's data scientists went on to build their own models on. I am currently building TaxOS, an AI agent for tax and financial planning.
-
-### Aligning stakeholders
-
-At EY, I went through models and architecture with engineers, then explained the same choices to the executives who had to make a decision. At RBC, I work with engineers and business teams to agree which problems AI should solve.
-
-### Leading teams
-
-At EY, I was the technical lead for small teams of data engineers and data scientists. I joined RBC in 2023 and now lead AI for client analytics in London.
-
-### Selling
-
-At EY, I was the solution architect on more than five proposals. I designed the solutions, wrote the statements of work and presented to client executives. That work won contracts in finance, healthcare and retail.
+This is just an overview. My [LinkedIn](https://www.linkedin.com/in/davidjianggorsline/) has the full professional picture, and my projects are on [GitHub](https://github.com/davidjiang-gorsline).
 
 ## Interests
 
