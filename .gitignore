@@ -2,6 +2,7 @@
 _site
 .sass-cache
 .vagrant
+.idea/
 
 # general
 .DS_Store
@@ -9,5 +10,3 @@ Thumbs.db
 ehthumbs.db
 
 Gemfile.lock
-
-beautiful-jekyll-theme-*.gem
