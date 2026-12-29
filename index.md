@@ -15,8 +15,6 @@ I've spent my career so far working towards being a full-stack AI expert: someon
 
 I started on the research side at USC, studying how training data affects language models. At EY, I picked up much of the rest. I designed machine learning platforms, led small technical teams, explained the trade-offs to executives and pitched for new projects. Now I lead AI for client analytics at RBC, which takes a bit of everything.
 
-[LinkedIn](https://www.linkedin.com/in/davidjianggorsline/) \| [GitHub](https://github.com/davidjiang-gorsline)
-
 ## Interests
 
 <div class="columns">
